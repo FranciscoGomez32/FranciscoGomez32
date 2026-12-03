@@ -41,11 +41,14 @@
   <img alt="HTML5" src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&amp;logo=html5&amp;logoColor=white">
   <img alt="CSS3" src="https://img.shields.io/badge/CSS3-663399?style=for-the-badge&amp;logo=css&amp;logoColor=white">
   <img alt="JavaScript" src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&amp;logo=javascript&amp;logoColor=1A1A1A">
+  <img alt="Bootstrap" src="https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&amp;logo=bootstrap&amp;logoColor=white">
+  <img alt="SCSS" src="https://img.shields.io/badge/SCSS-C6538C?style=for-the-badge&amp;logo=sass&amp;logoColor=white">
 </p>
 
 <p>
   <strong>Backend y bases de datos</strong><br>
   <img alt="PHP" src="https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&amp;logo=php&amp;logoColor=white">
+  <img alt="Laravel" src="https://img.shields.io/badge/Laravel-C92D21?style=for-the-badge&amp;logo=laravel&amp;logoColor=white">
   <img alt="Node.js" src="https://img.shields.io/badge/Node.js-387C39?style=for-the-badge&amp;logo=nodedotjs&amp;logoColor=white">
   <img alt="Express" src="https://img.shields.io/badge/Express-24292F?style=for-the-badge&amp;logo=express&amp;logoColor=white">
   <img alt="MySQL" src="https://img.shields.io/badge/MySQL-00618A?style=for-the-badge&amp;logo=mysql&amp;logoColor=white">
@@ -60,7 +63,7 @@
   <img alt="SSH" src="https://img.shields.io/badge/SSH-334155?style=for-the-badge&amp;logo=gnubash&amp;logoColor=white">
 </p>
 
-<p><strong>También he explorado</strong> Laravel, Angular y WordPress.</p>
+<p><strong>También he explorado</strong> Angular y WordPress.</p>
 
 <h2>Proyecto de fin de ciclo</h2>
 
