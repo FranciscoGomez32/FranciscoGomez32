@@ -1,14 +1,14 @@
-<!-- Referencias de diseño
-     Plantillas: https://github.com/durgeshsamariya/awesome-github-profile-readme-templates/tree/master/templates
-     Badges: https://github.com/Ileriayo/markdown-badges
--->
-
 <h1 align="center">Hola, soy Francisco Gómez Rodríguez 👋</h1>
-<p align="center"><a href="https://github.com/shamimsikder"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&duration=6000&pause=1000&color=4AF626&center=true&vCenter=true&width=435&lines=Hello+There%2C+I'm+Francisco+Gómez%F0%9F%91%8B
 
 <p align="center">
-  <strong>Desarrollo web full stack · Estudiante de 2.º de DAW</strong><br>
+  <img
+    src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;duration=6000&amp;pause=1000&amp;color=4AF626&amp;center=true&amp;vCenter=true&amp;width=435&amp;lines=Hello+there%2C+I%27m+Francisco+G%C3%B3mez+%F0%9F%91%8B"
+    alt="Hello World👋"
+  >
+</p>
 
+<p align="center">
+  <strong>Desarrollo web full stack · Estudiante de 2.º de DAW</strong>
 </p>
 
 <p align="center">
