@@ -2,7 +2,7 @@
 
 <p align="center">
   <img
-    src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;duration=6000&amp;pause=1000&amp;color=4AF626&amp;center=true&amp;vCenter=true&amp;width=435&amp;lines=Hello+World%2C">
+    src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;duration=6000&amp;pause=1000&amp;color=4AF626&amp;center=true&amp;vCenter=true&amp;width=435&amp;lines=Hello+World">
 </p>
 
 <p align="center">
