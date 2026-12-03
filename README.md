@@ -70,6 +70,6 @@
 <h3><a href="https://github.com/FranciscoGomez32/RepX">RepX</a></h3>
 
 <p>
-  RepX es mi propuesta de proyecto final de DAW. Quiero crear una aplicación web para gimnasio con
+  RepX es mi propuesta de proyecto final de DAW. Aplicación web de gestión de gimnasio con
   <strong>HTML, CSS, JavaScript, PHP y MySQL</strong>.
 </p>
