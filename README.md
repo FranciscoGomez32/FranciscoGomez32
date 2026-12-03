@@ -4,7 +4,7 @@
 -->
 
 <h1 align="center">Hola, soy Francisco Gómez Rodríguez 👋</h1>
-<p align="center"><a href="https://github.com/shamimsikder"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&duration=6000&pause=1000&color=2AA889&center=true&vCenter=true&width=435&lines=Hello+World
+<p align="center"><a href="https://github.com/shamimsikder"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&duration=6000&pause=1000&color=2AA889&center=true&vCenter=true&width=435&lines=Hello+World>
 
 <p align="center">
   <strong>Desarrollo web full stack · Estudiante de 2.º de DAW</strong><br>
