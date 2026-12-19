@@ -14,11 +14,6 @@
   <a href="https://github.com/FranciscoGomez32?tab=repositories"><img alt="Repositorios" src="https://img.shields.io/badge/Repositorios-24292F?style=for-the-badge&amp;logo=github&amp;logoColor=white"></a>
 </p>
 
-<p align="center">
-  <strong>Busco prácticas de desarrollo web</strong> · Febrero–marzo de 2027<br>
-  Córdoba, Puente Genil y alrededores
-</p>
-
 <hr>
 
 <h2>Sobre mí</h2>
